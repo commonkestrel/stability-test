@@ -1,0 +1,6 @@
+{
+  "terminal.integrated.defaultProfile.linux": "bash",
+  "idf.currentSetup": "/var/home/kestrel/.espressif/v5.5.2/esp-idf",
+  "idf.flashType": "UART",
+  "idf.port": "/dev/ttyACM0"
+}
